@@ -1,5 +1,7 @@
 ## How do I install the game?
-Currently, there is no "installer" for this program. We're looking into it, and hopefully will have something ready by v0.2.
+On the releases page, go to the most recently released version (v0.1-alpha), go down to "KingdomSimv 0.1.zip", and download. Inside here you'll find a lot of scary looking things, but just scroll down a little ways and you'll see and application called "KingdomSim.exe" Double click on that and it'll open the game! 
+
+You can right click on this app and click "create shortcut" to add a shortcut to where ever on your computer you'd like. That way it's easier next time you want to play!
 
 ## What's the goal of the game?
 Right now, the main goal is to survive as long as possible. Take care of your peeps! Make sure you've got enough food for them.
