@@ -1,3 +1,3 @@
 Welcome to the KingdomSim wiki!
 
-This game is still in pre-release, so feel free to add issues, bugs, etc.
+Watch for announcements on the [Discord server](https://discord.gg/JScgB6X)!
