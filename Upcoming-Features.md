@@ -24,5 +24,8 @@ Each of your peeps will have a skill ranking in each available skill. These skil
 # Large map
 Eventually, the map will be much, much bigger, allowing you to grow your single starting village into multiple villages spread across the continent. 
 
+# Ownership and a Feudal System
+You will start out with one small family of peeps that has claimed a large plot of land. Other peeps will arrive occasionally and settle one your family's land in exchange for paying rent. You'll be able to sell land, divide it among the heirs of this family, and negotiate rates for rent. Your level of control will increase as you research new abilities. 
+
 # Much, much more!
 There are so many features I'd like to pack into this little game. The list above is just a sampling. If you'd like to suggest a feature, please go to the "issues" tab and open a new issue with the "Feature Request" template. I'd love to hear your ideas!
