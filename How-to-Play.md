@@ -8,6 +8,8 @@ This game is turn-based, so you set up what you plan to do that month, then clic
 ### New Peeps
 Occasionally, if you have plenty of food in storage, a new peep will appear! These peeps will be randomly assigned to new jobs and houses. Empty houses will be filled first. Keep an eye on your farms. Each new farmer can support planting one plot, so make sure you're building enough farmland to sustain your population!
 
+Occasionally, your married peeps will have a baby! These children won't take food until age 1 (since they're nursing). When they reach age 12, they'll automatically be assigned to "farmer"
+
 ## Farming
 Your peeps need food! Each one will eat 1 Food per month, so you need to make sure you have food ready for them. You'll start with enough food to get them through until harvest.
 
@@ -19,7 +21,7 @@ In April, click on the top left corner of your farm plot to place seeds. In Apri
 Between May and October, you need to have at least 5 "[Farm Points](https://github.com/KylaBendrik/KingdomSim/wiki/How-to-Play#points)" per plot to keep your crops alive. 
 
 ### Harvesting
-In October, your crops will turn golden, signalling they are ready to harvest! You'll need 10 "[Farm Points](https://github.com/KylaBendrik/KingdomSim/wiki/How-to-Play#points)" per plot this month in order to get the food from these plots. As of Version 0.1.5, you get 25 food per plot when you click "Next Month" into November. All your fields should empty, and your food stockpile should be full!
+In October, your crops will turn golden, signaling they are ready to harvest! You'll need 10 "[Farm Points](https://github.com/KylaBendrik/KingdomSim/wiki/How-to-Play#points)" per plot this month in order to get the food from these plots. As of Version 0.1.5, you get 25 food per plot when you click "Next Month" into November. All your fields should empty, and your food stockpile should be full!
 
 ### Dead Plants
 If you planted more plants than you can take care of, the plot will die. Don't worry though, in November these plots will be automatically turned over and made empty again for next year. You won't waste any points on dead plots either, so if you aren't sure how many points you have, you can always plant more fields than you can sustain. You'll just have some dead plants sitting around all summer.
@@ -28,7 +30,7 @@ If you planted more plants than you can take care of, the plot will die. Don't w
 Make sure you make enough Small Barns to hold all the food you're making!
 
 ## Building
-To build new buildings, you need some builders. As of Version 0.1.5, you can build Houses, Wood Stockpiles, and Small Barns.
+To build new buildings, you need some builders. As of Version 0.1.8, you can build Houses, Wood Stockpiles, and Small Barns.
 
 ### Placing Construction Zones
 To place a new construction zone, just select something from the build list, then place it down anywhere, even on top of trees! The trees will reduce the amount of wood you need to build the house, but will add an extra 5 "[Build Points](https://github.com/KylaBendrik/KingdomSim/wiki/How-to-Play#points)" necessary to finish building the house.
@@ -43,7 +45,7 @@ A few of your peeps will be assigned to Gathering, and will automatically start 
 Make sure you have enough room for the wood, or else your peeps will stop gathering.
 
 ## Points
-Ok, but what are all these "points" we keep talking about? As of Version 0.1.5, each of your peeps has three skills:
+Ok, but what are all these "points" we keep talking about? As of Version 0.1.8, each of your peeps has three skills:
 * Building
 * Farming
 * Gathering
